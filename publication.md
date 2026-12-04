@@ -14,6 +14,17 @@ page_logo: "/assets/img/beihai.jpg"
 [<span class="medium-text">Google Scholar Profile</span>](https://scholar.google.co.uk/citations?user=Tp1RdIQAAAAJ&hl=en)  
 
 
+### 2027
+
+<span class="blue-italic">Tracing Knowledge and Reasoning in LLM</span>  
+Wang Y., Wang X., Liu Y., Xiao C., Vasilaki E., Nenadic G. nand <b>Lin C.</b>  
+<span class="blue-bold">Transactions of the Association for Computational Linguistics (TACL)</span> 
+
+<span class="blue-italic">Pairwise Evaluation at Scale: Comparison Structure and the Plateau Effect</span>  
+James J., Moosavi N. and <b>Lin C.</b>  
+<span class="blue-bold">EACL</span> 
+
+
 ### 2026
 
 <span class="blue-italic">A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression</span>  
