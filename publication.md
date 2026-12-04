@@ -16,7 +16,7 @@ page_logo: "/assets/img/beihai.jpg"
 
 ### 2027
 
-<span class="blue-italic">Tracing Knowledge and Reasoning in LLM</span>  
+<span class="blue-italic">Tracing Knowledge and Reasoning in LLMs</span>  
 Wang Y., Wang X., Liu Y., Xiao C., Vasilaki E., Nenadic G. nand <b>Lin C.</b>  
 <span class="blue-bold">Transactions of the Association for Computational Linguistics (TACL)</span> 
 
